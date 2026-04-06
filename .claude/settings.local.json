@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew clean:*)",
+      "Bash(cmd.exe /c \"gradlew.bat clean assembleDebug\")",
+      "Bash(cp \"/c/Users/Admin/AndroidStudioProjects/Foood/gradlew\" \"/c/Users/Admin/AndroidStudioProjects/TowerStax/gradlew\")",
+      "Bash(cp \"/c/Users/Admin/AndroidStudioProjects/Foood/gradlew.bat\" \"/c/Users/Admin/AndroidStudioProjects/TowerStax/gradlew.bat\")",
+      "Bash(chmod +x \"/c/Users/Admin/AndroidStudioProjects/TowerStax/gradlew\")",
+      "Bash(JAVA_HOME=\"/c/Program Files/Android/Android Studio/jre\" ./gradlew clean assembleDebug)",
+      "Bash(/c/Program Files/Android/Android Studio/jre/bin/java.exe:*)",
+      "Bash(taskkill //F //IM \"java.exe\")",
+      "Bash(gh auth:*)",
+      "Bash(git config:*)"
+    ]
+  }
+}
